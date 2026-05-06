@@ -65,20 +65,44 @@
 ![Adobe Photoshop](https://img.shields.io/badge/photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=debojit-dev0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=debojit-dev0&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-dev0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=debojit-dev0&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=debojit-dev0&theme=radical&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-dev0&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&langs_count=8" />
+</p>
 
 > 📝 **Note:** Most of my work lives in private repositories — stats above reflect public activity only.
 
 ## 🏆 GitHub Trophies
-![](https://github-trophies.vercel.app/?username=debojit-dev0&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=debojit-dev0&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" />
+</p>
+
+## 📈 Detailed Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=debojit-dev0&theme=radical" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=debojit-dev0&theme=radical" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=debojit-dev0&theme=radical" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=debojit-dev0&theme=radical" width="32%" />
+</p>
+
+## 📉 Activity Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=debojit-dev0&theme=react-dark&hide_border=true&area=true" width="100%" />
+</p>
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=debojit-dev0&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+</p>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=debojit-dev0&icon=0&color=0)](https://visitcount.itsvg.in)
