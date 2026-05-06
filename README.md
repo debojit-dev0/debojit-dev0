@@ -69,6 +69,8 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=debojit-dev0&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-dev0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+> 📝 **Note:** Most of my work lives in private repositories — stats above reflect public activity only.
+
 ## 🏆 GitHub Trophies
 ![](https://github-trophies.vercel.app/?username=debojit-dev0&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
