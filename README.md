@@ -11,15 +11,15 @@
 </p>
 
 # 💫 About Me:
-🔭 Currently building AI-powered products and bots at **Deb Bots**
-👯 Open to collaborating on AI/ML, automation, and open-source projects
-🤝 Looking for help with scalable ML systems and advanced AI workflows
-🌱 Learning deeper ML architectures and cloud-native development
-💬 Ask me about Python, AI/ML, bots, APIs, and graphic design
-⚡ Fun fact: I turn ideas into digital products — from concept to deployment
+🔭 Currently building AI-powered products and bots at **Deb Bots**  
+👯 Open to collaborating on AI/ML, automation, and open-source projects  
+🤝 Looking for help with scalable ML systems and advanced AI workflows  
+🌱 Learning deeper ML architectures and cloud-native development  
+💬 Ask me about Python, AI/ML, bots, APIs, and graphic design  
+⚡ Fun fact: I turn ideas into digital products — from concept to deployment  
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debojit-guchhait/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debojit-guchhait/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/coder_debojit)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](http://debojit.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/debojit-dev0)
@@ -65,8 +65,8 @@
 ![Adobe Photoshop](https://img.shields.io/badge/photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=debojit-dev0&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=debojit-dev0&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=debojit-dev0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=debojit-dev0&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-dev0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
