@@ -67,12 +67,12 @@
 # 📊 GitHub Stats:
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=debojit-dev0&show_icons=true&theme=radical&hide_border=true&count_private=true&cache_seconds=1800" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=debojit-dev0&theme=radical&hide_border=true" height="180" />
+  <img src="https://streak-stats.demolab.com?user=debojit-dev0&theme=radical&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojit-dev0&theme=radical&hide_border=true&layout=compact&langs_count=8&cache_seconds=1800" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=debojit-dev0&theme=radical" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=debojit-dev0&theme=radical" height="160" />
 </p>
 
 > 📝 **Note:** Most of my work lives in private repositories — stats above reflect public activity only.
