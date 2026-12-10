@@ -3,25 +3,40 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=debojit-dev0&label=Profile%20views&color=0e75b6&style=flat-square" alt="debojit-dev0" /> </p>
 
 <p align="center">
+  <b>Full-Stack Developer · AI &amp; ML Student · Founder @ <a href="https://debxlabs.com">DEBX Labs</a></b><br/>
   <i>Building AI products, breaking barriers, and designing the future.</i>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?lines=AI+%26+ML+Student;Developer+%26+Graphic+Designer;Founder+%40+Deb+Bots;Turning+Ideas+into+Digital+Products&center=true&width=480&height=45" />
+  <img src="https://readme-typing-svg.demolab.com?lines=Full-Stack+Developer+(Next.js+%7C+React+%7C+Node);AI+%26+ML+Student;Founder+%40+DEBX+Labs;Turning+Ideas+into+Digital+Products&center=true&width=480&height=45" />
 </p>
 
 # 💫 About Me:
-🔭 Currently building AI-powered products and bots at **Deb Bots**  
-👯 Open to collaborating on AI/ML, automation, and open-source projects  
+🔭 Currently building web, AI and automation products at **[DEBX Labs](https://debxlabs.com)** — *We Create. We Build. We Grow.*  
+🎓 Student at St. Claret College, Bengaluru — full-stack web development with Next.js, React and Node.js  
+👯 Open to freelance web projects through DEBX Labs, and to collaborating on AI/ML, automation and open source  
 🤝 Looking for help with scalable ML systems and advanced AI workflows  
 🌱 Learning deeper ML architectures and cloud-native development  
 💬 Ask me about Python, AI/ML, bots, APIs, and graphic design  
 ⚡ Fun fact: I turn ideas into digital products — from concept to deployment  
 
+# 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🧑‍🏫 **[Mentora](https://github.com/debojit-dev0/Mentora)** | Learn by teaching — explain a topic out loud to a live AI student that asks real questions, then get a knowledge-gap report | React (Vite), Express + WebSockets, Gemini Live |
+| 🌱 **[CarbonLens AI](https://github.com/debojit-dev0/CarbonLens)** · [Live demo](https://carbonlensai.vercel.app) | Carbon-aware compute monitoring — live GPU/CPU telemetry, CO₂ estimates and AI optimisation tips | Next.js, TypeScript, Tailwind, Firebase |
+| 💻 **[WebCRunner](https://github.com/debojit-dev0/WebCRunner)** | Browser-based C editor with a real sandboxed terminal — write, compile and run C with interactive input | Node.js, Express, xterm.js, GCC |
+| 🔐 **[PassStrength-Analyzer](https://github.com/debojit-dev0/PassStrength-Analyzer)** | Password strength scoring (zxcvbn) plus a targeted wordlist generator, CLI and GUI | Python, Tkinter |
+
+<p align="center"><a href="https://github.com/debojit-dev0?tab=repositories"><b>See all repositories →</b></a></p>
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debojit-guchhait/)
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/coder_debojit)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](http://debojit.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://debojit.vercel.app)
+[![DEBX Labs](https://img.shields.io/badge/DEBX_Labs-C1121F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://debxlabs.com)
+[![Email](https://img.shields.io/badge/hello@debxlabs.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@debxlabs.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/debojit-dev0)
 
 # 💻 Tech Stack:
@@ -67,7 +82,7 @@
 # 📊 GitHub Stats:
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=debojit-dev0&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=debojit-dev0&theme=radical&hide_border=true" alt="Debojit Guchhait GitHub streak" />
 </p>
 
 <p align="center">
@@ -89,9 +104,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=debojit-dev0&theme=radical" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=debojit-dev0&theme=radical" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=debojit-dev0&theme=radical" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=debojit-dev0&theme=radical" height="160" />
 </p>
 
 ## 📉 Activity Graph
